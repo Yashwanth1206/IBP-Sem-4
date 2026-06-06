@@ -1,0 +1,15 @@
+Merge Sort Algorithm Implementation Report
+==========================================
+
+Environment:
+- Array Size: 1,000,000 integers
+- Processes Available (Local Cores): 12
+
+Performance Results:
+- Standard Merge Sort Time: 4.2870 seconds
+- Parallel Merge Sort Time: 1.7558 seconds
+
+Conclusion:
+The parallel processing implementation outperformed the standard implementation.
+It is 59.04% faster with a 2.44x speedup on 12 cores.
+This speedup confirms that chunking the dataset and delegating the initial sort steps to multiple CPU cores can overcome Python's global interpreter lock (GIL) limitations using multiprocessing.
